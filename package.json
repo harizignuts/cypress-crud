@@ -4,8 +4,9 @@
   "description": "A Cypress testing template project",
   "main": "index.js",
   "engines": {
-    "node": "24",
-    "pnpm": "10"
+    "node": ">=24.x",
+    "pnpm": ">=10.x",
+    "npm": ">=10.x"
   },
   "scripts": {
     "cy:open": "cypress open",
@@ -16,6 +17,7 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
     "@types/node": "^24.10.1",
     "cypress": "^15.6.0",
     "typescript": "^5.9.3"
