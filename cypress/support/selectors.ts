@@ -13,11 +13,11 @@ export const selectors = {
   webTables: {
     addRecordBtn: "#addNewRecordButton",
     searchBox: "#searchBox",
-    tableRow: (data: string) => {
-      return `div.rt-tbody div.rt-tr-group:has(div.rt-td:contains("${data}"))`;
-    },
     editButton: 'span[title="Edit"]',
     deleteButton: 'span[title="Delete"]',
+    tableGroup: ".rt-tr-group",
+    tableCell: ".rt-td",
+    tableRow: ".rt-tr",
   },
 
   registrationForm: {
